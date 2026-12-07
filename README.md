@@ -27,6 +27,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0724-find-pivot-index](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1480-running-sum-of-1d-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
@@ -215,6 +216,7 @@
 | ------- |
 | [0724-find-pivot-index](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1480-running-sum-of-1d-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## String
 |  |
 | ------- |
