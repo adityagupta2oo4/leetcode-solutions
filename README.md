@@ -173,6 +173,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0155-min-stack](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
@@ -242,4 +243,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0020-valid-parentheses) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
