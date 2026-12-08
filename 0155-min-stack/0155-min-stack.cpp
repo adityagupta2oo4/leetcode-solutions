@@ -1,19 +1,17 @@
 class MinStack {
 public:
 
-    stack<int> st;
-    stack<int> minst;
+    stack<int> st,minst;
 
     MinStack() {
 
     }
     
     void push(int value) {
-        if(this->minst.size() ==  0) this->minst.push(value);
-        else if(this->minst.size() && this->minst.top()>=value ){
+        this->st.push(value);
+        if(this->minst.empty() || this->minst.top()>=value ){
             this->minst.push(value);
         }
-        this->st.push(value);
 
     }
     
@@ -26,11 +24,11 @@ public:
     }
     
     int top() {
-        return this->st.top();
+        return  this->st.empty() ? -1 : this->st.top();
     }
     
     int getMin() {
-        return this->minst.top();
+        return this->minst.empty() ? -1 : this->minst.top();
     }
 };
 
