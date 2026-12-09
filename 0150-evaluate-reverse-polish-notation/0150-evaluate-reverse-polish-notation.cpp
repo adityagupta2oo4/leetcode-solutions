@@ -2,10 +2,11 @@ class Solution {
 public:
     int evalRPN(vector<string>& tokens) {
         stack<int> st;
-        int a,b,temp;
-        char y;
+        
         for(string x: tokens){
             
+            int a,b,temp;
+            char y;
             if( st.size()>1 && (x == "+" || x == "*" || x == "-" || x == "/")){
                 a = st.top();
                 st.pop();
