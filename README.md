@@ -17,6 +17,7 @@
 | [0075-sort-colors](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0090-subsets-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0287-find-the-duplicate-number](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
@@ -80,6 +81,7 @@
 | [0060-permutation-sequence](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0060-permutation-sequence) |
 | [0062-unique-paths](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0066-plus-one) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Recursion
 |  |
 | ------- |
@@ -173,6 +175,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
