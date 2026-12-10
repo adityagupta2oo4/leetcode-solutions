@@ -1,7 +1,6 @@
 class Solution {
 public:
     vector<int> dailyTemperatures(vector<int>& temp) {
-        vector<int> ans;
         stack<int> st;
         vector<int> index(temp.size());
 
@@ -11,16 +10,13 @@ public:
                 st.pop();
             }
 
-            index[i]  = st.empty() ? i: st.top();
+            index[i]  = st.empty() ? 0 : st.top() -i;
 
             st.push(i);
         }
 
-        for(int j = 0 ; j<temp.size() ; j++){
 
-            ans.push_back(index[j]-j); 
-        }
 
-        return ans;
+        return index;
     }
 };
