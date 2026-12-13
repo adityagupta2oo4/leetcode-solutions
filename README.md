@@ -64,6 +64,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0278-first-bad-version](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0493-reverse-pairs](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -266,4 +267,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
