@@ -29,7 +29,6 @@ public:
                 }
             }
 
-            cout<<cur_days<<" "<<mid<<endl;
       
             if(cur_days <= days){
                 min_wt = min_wt>mid ? mid : min_wt;
