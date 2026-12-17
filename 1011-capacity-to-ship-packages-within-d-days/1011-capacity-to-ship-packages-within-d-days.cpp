@@ -14,8 +14,9 @@ public:
 
             int cur_days =1;
             int temp_w = mid;
+            int x;
             for(int i = 0 ; i<n ; i++){
-                int x = weights[i];
+                x = weights[i];
                 if(temp_w ==x){
                     cur_days = i==(n-1) ? cur_days :++cur_days;
                     temp_w = mid;
