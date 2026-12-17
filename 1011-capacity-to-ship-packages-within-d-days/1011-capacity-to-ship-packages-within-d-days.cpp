@@ -12,6 +12,7 @@ public:
         while(low <= high){
             long long mid = low+(high-low)/2;
 
+            // it's better to put this whole logic in an funciton returning true or false
             int cur_days =1;
             int temp_w = mid;
             int x;
