@@ -2,27 +2,25 @@ class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
         
-        int row = matrix.size();
-        int col = matrix[0].size();
+        int m = matrix.size(); //row
+        int n = matrix[0].size(); // col
 
-        int left = 0;
-        int right = row * col - 1;
+        int low =0;
+        int high = m*n -1;
 
-        while (left <= right) {
-            int mid = left + (right - left) / 2;
+        while(low<=high){
 
-            // Convert 1D index → 2D
-            int r = mid / col;
-            int c = mid % col;
+            int mid = low + (high-low)/2;
+            int r = mid/n;
+            int c  = mid - n*r;
 
-            if (matrix[r][c] == target) return true;
-
-            if (matrix[r][c] < target)
-                left = mid + 1;
-            else
-                right = mid - 1;
+            if(matrix[r][c] == target) return true;
+            else if(matrix[r][c]<target) low = mid+1;
+            else if(matrix[r][c]>target) high = mid-1;
         }
 
         return false;
+
+        
     }
 };
