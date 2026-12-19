@@ -98,6 +98,7 @@
 | [0062-unique-paths](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0412-fizz-buzz](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0412-fizz-buzz) |
 ## Recursion
 |  |
 | ------- |
@@ -251,6 +252,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0131-palindrome-partitioning](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
+| [0412-fizz-buzz](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Algorithm X
 |  |
@@ -264,6 +266,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Bracket Sequences
 |  |
