@@ -40,6 +40,7 @@
 | [0875-koko-eating-bananas](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1046-last-stone-weight](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [1480-running-sum-of-1d-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
@@ -182,6 +183,7 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
+| [1046-last-stone-weight](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1046-last-stone-weight) |
 ## Bucket Sort
 |  |
 | ------- |
