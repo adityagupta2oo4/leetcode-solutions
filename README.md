@@ -42,6 +42,7 @@
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1046-last-stone-weight) |
 | [1480-running-sum-of-1d-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
@@ -97,6 +98,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0074-search-a-2d-matrix](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [1672-richest-customer-wealth](https://github.com/adityagupta2oo4/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
 | ------- |
